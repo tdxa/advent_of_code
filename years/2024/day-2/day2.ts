@@ -1,7 +1,9 @@
 import { WINDOWS_NEWLINE } from "../../../constants";
 import { readFile } from "../../../helpers/files";
 
-const INPUT_FILE = __dirname + "/input.txt";
+import path from "path";
+
+const INPUT_FILE = path.join(import.meta.dirname, "input.txt");
 
 const lines = readFile(INPUT_FILE).split(WINDOWS_NEWLINE);
 const reports = lines.map((line) => line.split(" ").map(Number));

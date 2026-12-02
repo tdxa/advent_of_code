@@ -1,22 +1,22 @@
-const child_process = require("child_process");
-const fs = require("fs");
+import { execFileSync } from "node:child_process";
+import fs from "node:fs";
 
 const [, , year, day] = process.argv;
 
-const isValidInput = (year, day) => {
-  const isValidYear = /^\d{4}$/.test(year);
-  const isValidDay = /^\d{1,2}$/.test(day);
+const isValidInput = (yearValue: string, dayValue: string): boolean => {
+  const isValidYear = /^\d{4}$/.test(yearValue);
+  const isValidDay = /^\d{1,2}$/.test(dayValue);
   return isValidYear && isValidDay;
 };
 
-const getTestPath = (year, day) => {
-  if (isValidInput(year, day)) {
-    return `./years/${year}/day-${day}/day${day}.test.ts`;
-  } else {
+const getTestPath = (yearValue: string, dayValue: string): string => {
+  if (!isValidInput(yearValue, dayValue)) {
     throw new Error(
-      "Invalid year or day format. Please provide a valid year (e.g., 2023) and day (e.g., 1)."
+      "Invalid year or day format. Please provide a valid year (e.g., 2026) and day (e.g., 1).",
     );
   }
+
+  return `./years/${yearValue}/day-${dayValue}/day${dayValue}.test.ts`;
 };
 
 try {
@@ -31,10 +31,17 @@ try {
     throw new Error(`File '${testPath}' does not exist.`);
   }
 
-  const result = child_process.execSync(`jest ${testPath}`, {
+  execFileSync("jest", [testPath], {
     stdio: "inherit",
+    env: {
+      ...process.env,
+      NODE_OPTIONS: process.env.NODE_OPTIONS
+        ? `${process.env.NODE_OPTIONS} --experimental-vm-modules`
+        : "--experimental-vm-modules",
+    },
   });
 } catch (error) {
-  console.error((error as Error).message);
+  const message = error instanceof Error ? error.message : String(error);
+  console.error(message);
   process.exit(1);
 }

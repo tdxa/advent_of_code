@@ -1,8 +1,9 @@
 import { sumArray } from "../../../helpers/array";
 import { readFile } from "../../../helpers/files";
 import { WINDOWS_NEWLINE } from "../../../constants/index";
+import path from "path";
 
-const INPUT_FILE = __dirname + "/input.txt";
+const INPUT_FILE = path.join(import.meta.dirname, "input.txt");
 
 const lines = readFile(INPUT_FILE).split(WINDOWS_NEWLINE);
 

@@ -3,7 +3,9 @@ import { multiplyAllElementsArray, sumArray } from "../../../helpers/array";
 import { readFile } from "../../../helpers/files";
 import { Color, GameData, GameStats, Posibilities } from "./types";
 
-const INPUT_FILE = __dirname + "/input.txt";
+import path from "path";
+
+const INPUT_FILE = path.join(import.meta.dirname, "input.txt");
 
 const lines = readFile(INPUT_FILE).split(WINDOWS_NEWLINE);
 
