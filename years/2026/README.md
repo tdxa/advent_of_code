@@ -46,4 +46,4 @@ Collect stars by solving puzzles. Two puzzles will be made available on each day
 | [Day 24: TBD]()                                                                                       |          |          |
 | [Day 25: TBD]()                                                                                       |          |          |
 
-### Total stars: 5🌟
+### Total stars: 2🌟
