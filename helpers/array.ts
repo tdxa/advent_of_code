@@ -7,7 +7,7 @@ export const multiplyAllElementsArray = (array: Array<number>): number =>
   array.reduce((a, b) => a * b);
 
 /**
- * Counts the occurrences of a specified value in an array.
+ * Counts the occurrences of a specified number value in an array.
  *
  * @param {Array<number>} arr - The array of numbers to search.
  * @param {number} value - The value to count occurrences of.
@@ -22,3 +22,41 @@ export const multiplyAllElementsArray = (array: Array<number>): number =>
  */
 export const getValueFrequency = (arr: Array<number>, value: number) =>
   arr.filter((val) => val === value).length;
+
+
+/**
+ * Counts how many times each element appears in an array.
+ *
+ * @template T - The type of elements in the input array.
+ * @param {readonly T[]} items - The array of elements to count.
+ * @returns {Map<T, number>} A map from each unique element to its occurrence count.
+ *
+ * @example
+ * const counts = countFrequencies(["a", "b", "a"]);
+ * // Map(2) { "a" => 2, "b" => 1 }
+ */
+export const countFrequencies = <T>(items: readonly T[]): Map<T, number> => {
+  const counts = new Map<T, number>();
+
+  for (const item of items) {
+    counts.set(item, (counts.get(item) ?? 0) + 1);
+  }
+
+  return counts;
+};
+
+export const getTopFrequent = <T>(
+  items: readonly T[],
+  limit: number,
+): Array<{ value: T; count: number }> => {
+  const safeLimit = Math.max(0, limit);
+
+  if (safeLimit === 0) return [];
+
+  return Array.from(countFrequencies(items), ([value, count]) => ({
+    value,
+    count,
+  }))
+    .sort((a, b) => b.count - a.count)
+    .slice(0, safeLimit);
+};
