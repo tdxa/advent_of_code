@@ -45,18 +45,27 @@ export const countFrequencies = <T>(items: readonly T[]): Map<T, number> => {
   return counts;
 };
 
-export const getTopFrequent = <T>(
+
+export type FrequencyDirection = "top" | "less";
+
+/**
+ * Returns the most or least frequent elements from an array.
+ */
+export const getFrequentByDirection = <T>(
   items: readonly T[],
   limit: number,
+  direction: FrequencyDirection = "top",
 ): Array<{ value: T; count: number }> => {
   const safeLimit = Math.max(0, limit);
 
   if (safeLimit === 0) return [];
 
+  const multiplier = direction === "top" ? -1 : 1;
+
   return Array.from(countFrequencies(items), ([value, count]) => ({
     value,
     count,
   }))
-    .sort((a, b) => b.count - a.count)
+    .sort((a, b) => (a.count - b.count) * multiplier)
     .slice(0, safeLimit);
 };

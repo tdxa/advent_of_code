@@ -1,7 +1,7 @@
 import path from "node:path";
 import { readFile } from "../../../helpers/files.js";
 import { parseToNumber } from "../../../helpers/number.js";
-import { getTopFrequent, multiplyAllElementsArray } from "../../../helpers/array.js";
+import { getFrequentByDirection, multiplyAllElementsArray } from "../../../helpers/array.js";
 
 import { WINDOWS_NEWLINE } from "../../../constants/index.js";
 
@@ -16,11 +16,24 @@ const parseIds = (rawInput: string): number[] =>
 
 
 
-const solve = (rawInput: string): number => {
+const solveOne = (rawInput: string): number => {
   const ids = parseIds(rawInput);
 
 
-  const topThree = getTopFrequent(ids, 3);
+  const topThree = getFrequentByDirection(ids, 3, "top");
+
+  if (topThree.length < 3) { 
+    throw new Error("Expected at least 3 distinct IDs in input.");
+  }
+
+  return multiplyAllElementsArray(topThree.map((entry) => entry.value));
+};
+
+const solveTwo = (rawInput: string): number => {
+  const ids = parseIds(rawInput);
+
+
+  const topThree = getFrequentByDirection(ids, 3, "less");
 
   if (topThree.length < 3) {
     throw new Error("Expected at least 3 distinct IDs in input.");
@@ -29,5 +42,6 @@ const solve = (rawInput: string): number => {
   return multiplyAllElementsArray(topThree.map((entry) => entry.value));
 };
 
-console.log(solve(readFile(INPUT_FILE)));
+console.log(solveOne(readFile(INPUT_FILE)));
+console.log(solveTwo(readFile(INPUT_FILE)));
 
