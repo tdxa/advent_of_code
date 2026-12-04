@@ -10,7 +10,7 @@
   "scripts": {
     "advent": "tsx ./scripts/runAdvent.ts",
     "advent-test": "tsx ./scripts/runAdventTest.ts",
-    "test": "jest",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write ."
   },
