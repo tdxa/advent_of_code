@@ -1,4 +1,4 @@
-# Day 2: Dusty Shed
+# Day 2: Fulminating Farmland
 
 ## --- Part One ---
 
