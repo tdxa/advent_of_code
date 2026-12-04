@@ -4,7 +4,9 @@
  * @returns The rotated matrix.
  */
 export const matrixRotate90 = <T>(matrix: Array<Array<T>>): Array<Array<T>> =>
-  matrix[0].map((_, colIndex) => matrix.map((row) => row[colIndex]).reverse());
+  matrix[0]!.map((_, colIndex) =>
+    matrix.map((row) => row[colIndex]!).reverse(),
+  );
 
 /**
  * Rotates a 2D matrix 45 degrees.
@@ -16,7 +18,7 @@ export const matrixRotate45 = <T>(
   matrix: Array<Array<T>>,
   bottom: boolean = false
 ): Array<Array<T>> => {
-  const length = { x: matrix[0].length, y: matrix.length }; // x for rows, y for columns
+  const length = { x: matrix[0]!.length, y: matrix.length }; // x for rows, y for columns
   const maxDimension = Math.max(length.x, length.y);
 
   const rotated: Array<Array<T>> = [];
@@ -28,7 +30,7 @@ export const matrixRotate45 = <T>(
       const x = k - (bottom ? length.y - y : y);
 
       if (x >= 0 && x < length.x) {
-        tempRow.push(matrix[y][x]);
+        tempRow.push(matrix[y]![x]!);
       }
     }
     if (tempRow.length > 0) {

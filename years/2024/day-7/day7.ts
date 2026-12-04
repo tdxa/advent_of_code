@@ -16,6 +16,7 @@ type Equation = {
 
 const equations: Array<Equation> = lines.map((line) => {
   const [target, numbers] = line.split(": ");
+  if (!target || !numbers) throw new Error(`Malformed line: "${line}"`);
   return {
     target: Number(target),
     numbers: numbers.split(" ").map(Number),
@@ -44,9 +45,10 @@ const isEquationValid = ({ target, numbers }: Equation): boolean => {
   const combinations = generateCombinations(numbers.length - 1, operators);
 
   return combinations.some((ops) => {
-    let result = numbers[0];
+    let result = numbers[0]!;
     ops.split("").forEach((op, i) => {
-      result = op === "+" ? result + numbers[i + 1] : result * numbers[i + 1];
+      result =
+        op === "+" ? result + numbers[i + 1]! : result * numbers[i + 1]!;
     });
     return result === target;
   });

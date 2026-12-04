@@ -14,6 +14,7 @@ const rightColumn: Array<number> = [];
 
 lines.forEach((line) => {
   const [left, right] = line.split(REGEX_SPACE_ONE_OR_MORE).map(Number);
+  if (left === undefined || right === undefined) return;
   leftColumn.push(left);
   rightColumn.push(right);
 });
@@ -28,7 +29,7 @@ const calculateDistance = (
   rightColumn: Array<number>
 ): number =>
   leftColumn.reduce(
-    (sum, leftValue, i) => sum + Math.abs(leftValue - rightColumn[i]),
+    (sum, leftValue, i) => sum + Math.abs(leftValue - rightColumn[i]!),
     0
   );
 

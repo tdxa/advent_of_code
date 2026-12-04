@@ -44,11 +44,11 @@ const isValidA = (
   x: number
 ): boolean => {
   const isTopLeftBottomRight =
-    (puzzle[y - 1][x - 1] === "M" && puzzle[y + 1][x + 1] === "S") ||
-    (puzzle[y - 1][x - 1] === "S" && puzzle[y + 1][x + 1] === "M");
+    (puzzle[y - 1]![x - 1] === "M" && puzzle[y + 1]![x + 1] === "S") ||
+    (puzzle[y - 1]![x - 1] === "S" && puzzle[y + 1]![x + 1] === "M");
   const isTopRightBottomLeft =
-    (puzzle[y - 1][x + 1] === "S" && puzzle[y + 1][x - 1] === "M") ||
-    (puzzle[y - 1][x + 1] === "M" && puzzle[y + 1][x - 1] === "S");
+    (puzzle[y - 1]![x + 1] === "S" && puzzle[y + 1]![x - 1] === "M") ||
+    (puzzle[y - 1]![x + 1] === "M" && puzzle[y + 1]![x - 1] === "S");
 
   return isTopLeftBottomRight && isTopRightBottomLeft;
 };
@@ -59,7 +59,7 @@ const countXmasMatches = (matrix: Array<Array<string>>): number => {
 
   return range
     .flatMap((y) =>
-      range.map((x) => (matrix[y][x] === "A" && isValidA(matrix, y, x) ? 1 : 0))
+      range.map((x) => (matrix[y]![x] === "A" && isValidA(matrix, y, x) ? 1 : 0))
     )
     .reduce((acc: number, match: number) => acc + match, 0);
 };

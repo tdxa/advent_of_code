@@ -27,6 +27,7 @@ export const transformGamesData = (games: Array<string>): GameData => {
       if (colors) {
         colors.forEach((color) => {
           const [countStr, colorStr] = color.split(" ");
+          if (!countStr || !colorStr) return;
           const count = parseInt(countStr);
 
           if (["blue", "red", "green"].includes(colorStr)) {
@@ -49,7 +50,7 @@ export const checkGamePossibility = (games: GameData): Posibilities => {
   for (const gameId in games) {
     if (Object.prototype.hasOwnProperty.call(games, gameId)) {
       const id = parseInt(gameId);
-      const game = games[id];
+      const game = games[id]!;
 
       const isPossible = Object.entries(game).every(([color, counts]) =>
         counts.every((count: number) => count <= GAME_LIMITS[color as Color])
@@ -71,7 +72,7 @@ export const getMinimumCubes = (game: GameStats): Array<number> =>
 export const findFewestCubes = (games: GameData): Array<Array<number>> =>
   Object.keys(games).map((gameId: string) => {
     const id = parseInt(gameId);
-    const game = games[id];
+    const game = games[id]!;
 
     return getMinimumCubes(game);
   });

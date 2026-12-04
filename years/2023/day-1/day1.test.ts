@@ -23,7 +23,7 @@ describe("Recover Calibration Values - part 1", () => {
 
 describe("Recover Calibration Values - part 2", () => {
   it("Replaces overlapping combinations correctly", () => {
-    const testCases: Array<Array<string>> = [
+    const testCases: Array<[string, string]> = [
       ["xtwonex", "xt2o1ex"],
       ["threeightoep", "t3e8toep"],
     ];

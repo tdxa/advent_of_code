@@ -14,16 +14,16 @@ const checkValid = (arr: Array<number>) => {
   let isIncreasing: boolean | null = null;
 
   for (let i = 0; i < arr.length - 1; i++) {
-    const difference = Math.abs(arr[i] - arr[i + 1]);
+    const difference = Math.abs(arr[i]! - arr[i + 1]!);
 
     if (difference < 1 || difference > 3) return false;
 
     if (isIncreasing === null) {
-      isIncreasing = arr[i + 1] > arr[i];
+      isIncreasing = arr[i + 1]! > arr[i]!;
     } else if (
       //check if the current value breaks the pattern
-      (isIncreasing && arr[i + 1] < arr[i]) ||
-      (!isIncreasing && arr[i + 1] > arr[i])
+      (isIncreasing && arr[i + 1]! < arr[i]!) ||
+      (!isIncreasing && arr[i + 1]! > arr[i]!)
     ) {
       return false;
     }
