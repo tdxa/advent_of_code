@@ -26,7 +26,7 @@ export const recoverCalibrationValues = (
     Array<string>
   >;
   const calibrationValues = linesDigits.map(
-    (line) => line[0] + line[line.length - 1]
+    (line) => line[0]! + line[line.length - 1]!
   );
   return calibrationValues;
 };
