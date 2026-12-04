@@ -21,7 +21,7 @@ Collect stars by solving puzzles. Two puzzles will be made available on each day
 | Day                                                                                                   | Part One | Part Two |
 | ----------------------------------------------------------------------------------------------------- | :------: | :------: |
 | [ 📦 Day 1: Dusty Shed ](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-1) |    ⭐    |    ⭐    |
-| [ 🤖 Day 2: Fulminating Farmland](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-2)   |    ⏳    |     ⏳   |
+| [ 🤖 Day 2: Fulminating Farmland](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-2)   |    ⭐    |     ⭐   |
 | [Day 3: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-3) | ⏳ | ⏳ |
 | [Day 4: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-4) | ⏳ | ⏳ |
 | [Day 5: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-5) | ⏳ | ⏳ |
@@ -45,4 +45,4 @@ Collect stars by solving puzzles. Two puzzles will be made available on each day
 | [Day 23: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-23) | ⏳ | ⏳ |
 | [Day 24: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-24) | ⏳ | ⏳ |
 
-### Total stars: 2🌟
+### Total stars: 4🌟
