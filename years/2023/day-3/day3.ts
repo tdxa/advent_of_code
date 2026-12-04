@@ -1,10 +1,10 @@
 import { WINDOWS_NEWLINE } from "../../../constants";
-import { readFile } from "../../../helpers/files";
+import { getDirname, readFile } from "../../../helpers/files";
 import { NumberItem, ProcessedLines, SymbolItem } from "./types";
 
 import path from "path";
 
-const INPUT_FILE = path.join(import.meta.dirname, "input.txt");
+const INPUT_FILE = path.join(getDirname(import.meta.url), "input.txt");
 const lines = readFile(INPUT_FILE).split(WINDOWS_NEWLINE);
 
 export const processLinesToItems = (lines: Array<string>): ProcessedLines => {

@@ -1,11 +1,11 @@
 import path from "node:path";
-import { readFile } from "../../../helpers/files.js";
+import { getDirname, readFile } from "../../../helpers/files.js";
 import { parseToNumber } from "../../../helpers/number.js";
 import { getFrequentByDirection, multiplyAllElementsArray } from "../../../helpers/array.js";
 
 import { WINDOWS_NEWLINE } from "../../../constants/index.js";
 
-const INPUT_FILE = path.join(import.meta.dirname, "input.txt");
+const INPUT_FILE = path.join(getDirname(import.meta.url), "input.txt");
 
 const parseIds = (rawInput: string): number[] =>
   rawInput
