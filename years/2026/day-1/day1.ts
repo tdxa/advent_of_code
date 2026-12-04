@@ -16,7 +16,7 @@ const parseIds = (rawInput: string): number[] =>
 
 
 
-const solveOne = (rawInput: string): number => {
+export const solveOne = (rawInput: string): number => {
   const ids = parseIds(rawInput);
 
 
@@ -29,7 +29,7 @@ const solveOne = (rawInput: string): number => {
   return multiplyAllElementsArray(topThree.map((entry) => entry.value));
 };
 
-const solveTwo = (rawInput: string): number => {
+export const solveTwo = (rawInput: string): number => {
   const ids = parseIds(rawInput);
 
 
