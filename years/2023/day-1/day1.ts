@@ -1,11 +1,11 @@
 import { sumArray } from "../../../helpers/array";
 import { getDirname, readFile } from "../../../helpers/files";
-import { WINDOWS_NEWLINE } from "../../../constants/index";
+import { NEWLINE_RGX } from "../../../constants/index";
 import path from "path";
 
 const INPUT_FILE = path.join(getDirname(import.meta.url), "input.txt");
 
-const lines = readFile(INPUT_FILE).split(WINDOWS_NEWLINE);
+const lines = readFile(INPUT_FILE).split(NEWLINE_RGX);
 
 export const DIGIT_NAMES_MAP: Record<string, string> = {
   one: "o1e",

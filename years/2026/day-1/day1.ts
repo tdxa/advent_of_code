@@ -3,13 +3,13 @@ import { getDirname, readFile } from "../../../helpers/files.js";
 import { parseToNumber } from "../../../helpers/number.js";
 import { getFrequentByDirection, multiplyAllElementsArray } from "../../../helpers/array.js";
 
-import { WINDOWS_NEWLINE } from "../../../constants/index.js";
+import { NEWLINE_RGX } from "../../../constants/index.js";
 
 const INPUT_FILE = path.join(getDirname(import.meta.url), "input.txt");
 
 const parseIds = (rawInput: string): number[] =>
   rawInput
-    .split(WINDOWS_NEWLINE)
+    .split(NEWLINE_RGX)
     .map((line) => line.trim())
     .filter((line) => line.length > 0)
     .map((line) => parseToNumber(line));

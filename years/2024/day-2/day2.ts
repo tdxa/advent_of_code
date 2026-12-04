@@ -1,11 +1,11 @@
-import { WINDOWS_NEWLINE } from "../../../constants";
+import { NEWLINE_RGX } from "../../../constants";
 import { getDirname, readFile } from "../../../helpers/files";
 
 import path from "path";
 
 const INPUT_FILE = path.join(getDirname(import.meta.url), "input.txt");
 
-const lines = readFile(INPUT_FILE).split(WINDOWS_NEWLINE);
+const lines = readFile(INPUT_FILE).split(NEWLINE_RGX);
 const reports = lines.map((line) => line.split(" ").map(Number));
 
 // PART ONE

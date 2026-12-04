@@ -1,4 +1,4 @@
-import { WINDOWS_NEWLINE } from "../../../constants";
+import { NEWLINE_RGX } from "../../../constants";
 import { REGEX_SPACE_ONE_OR_MORE } from "../../../constants/regex";
 import { getValueFrequency } from "../../../helpers/array";
 import { getDirname, readFile } from "../../../helpers/files";
@@ -7,7 +7,7 @@ import path from "path";
 
 const INPUT_FILE = path.join(getDirname(import.meta.url), "input.txt");
 
-const lines = readFile(INPUT_FILE).split(WINDOWS_NEWLINE);
+const lines = readFile(INPUT_FILE).split(NEWLINE_RGX);
 
 const leftColumn: Array<number> = [];
 const rightColumn: Array<number> = [];

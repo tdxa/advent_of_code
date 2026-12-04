@@ -1,3 +1,3 @@
-export const WINDOWS_NEWLINE = /\r?\n/
+export const NEWLINE_RGX = /\r?\n/
 
 

@@ -1,4 +1,4 @@
-import { WINDOWS_NEWLINE } from "../../../constants";
+import { NEWLINE_RGX } from "../../../constants";
 import { multiplyAllElementsArray, sumArray } from "../../../helpers/array";
 import { getDirname, readFile } from "../../../helpers/files";
 import { Color, GameData, GameStats, Posibilities } from "./types";
@@ -7,7 +7,7 @@ import path from "path";
 
 const INPUT_FILE = path.join(getDirname(import.meta.url), "input.txt");
 
-const lines = readFile(INPUT_FILE).split(WINDOWS_NEWLINE);
+const lines = readFile(INPUT_FILE).split(NEWLINE_RGX);
 
 const GAME_LIMITS = {
   red: 12,

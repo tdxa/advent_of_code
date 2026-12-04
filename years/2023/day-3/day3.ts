@@ -1,11 +1,11 @@
-import { WINDOWS_NEWLINE } from "../../../constants";
+import { NEWLINE_RGX } from "../../../constants";
 import { getDirname, readFile } from "../../../helpers/files";
 import { NumberItem, ProcessedLines, SymbolItem } from "./types";
 
 import path from "path";
 
 const INPUT_FILE = path.join(getDirname(import.meta.url), "input.txt");
-const lines = readFile(INPUT_FILE).split(WINDOWS_NEWLINE);
+const lines = readFile(INPUT_FILE).split(NEWLINE_RGX);
 
 export const processLinesToItems = (lines: Array<string>): ProcessedLines => {
   const numbers: Array<NumberItem> = [];
