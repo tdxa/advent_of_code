@@ -22,28 +22,27 @@ Collect stars by solving puzzles. Two puzzles will be made available on each day
 | ----------------------------------------------------------------------------------------------------- | :------: | :------: |
 | [ 📦 Day 1: Dusty Shed ](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-1) |    ⭐    |    ⭐    |
 | [ 🤖 Day 2: Fulminating Farmland](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-2)   |    ⏳    |     ⏳   |
-| [ Day 3: TBD ]()       |        |        |
-| [ Day 4: TBD]() |       |        |
-| [ Day 5: TBD]()                                                                                       |          |          |
-| [ Day 6: TBD]()                                                                                       |          |          |
-| [ Day 7: TBD]()                                                                                       |          |          |
-| [Day 8: TBD]()                                                                                        |          |          |
-| [Day 9: TBD]()                                                                                        |          |          |
-| [Day 10: TBD]()                                                                                       |          |          |
-| [Day 11: TBD]()                                                                                       |          |          |
-| [Day 12: TBD]()                                                                                       |          |          |
-| [Day 13: TBD]()                                                                                       |          |          |
-| [Day 14: TBD]()                                                                                       |          |          |
-| [Day 15: TBD]()                                                                                       |          |          |
-| [Day 16: TBD]()                                                                                       |          |          |
-| [Day 17: TBD]()                                                                                       |          |          |
-| [Day 18: TBD]()                                                                                       |          |          |
-| [Day 19: TBD]()                                                                                       |          |          |
-| [Day 20: TBD]()                                                                                       |          |          |
-| [Day 21: TBD]()                                                                                       |          |          |
-| [Day 22: TBD]()                                                                                       |          |          |
-| [Day 23: TBD]()                                                                                       |          |          |
-| [Day 24: TBD]()                                                                                       |          |          |
-| [Day 25: TBD]()                                                                                       |          |          |
+| [Day 3: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-3) | ⏳ | ⏳ |
+| [Day 4: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-4) | ⏳ | ⏳ |
+| [Day 5: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-5) | ⏳ | ⏳ |
+| [Day 6: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-6) | ⏳ | ⏳ |
+| [Day 7: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-7) | ⏳ | ⏳ |
+| [Day 8: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-8) | ⏳ | ⏳ |
+| [Day 9: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-9) | ⏳ | ⏳ |
+| [Day 10: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-10) | ⏳ | ⏳ |
+| [Day 11: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-11) | ⏳ | ⏳ |
+| [Day 12: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-12) | ⏳ | ⏳ |
+| [Day 13: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-13) | ⏳ | ⏳ |
+| [Day 14: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-14) | ⏳ | ⏳ |
+| [Day 15: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-15) | ⏳ | ⏳ |
+| [Day 16: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-16) | ⏳ | ⏳ |
+| [Day 17: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-17) | ⏳ | ⏳ |
+| [Day 18: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-18) | ⏳ | ⏳ |
+| [Day 19: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-19) | ⏳ | ⏳ |
+| [Day 20: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-20) | ⏳ | ⏳ |
+| [Day 21: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-21) | ⏳ | ⏳ |
+| [Day 22: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-22) | ⏳ | ⏳ |
+| [Day 23: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-23) | ⏳ | ⏳ |
+| [Day 24: TBD](https://github.com/tdxa/advent_of_code/tree/master/years/2026/day-24) | ⏳ | ⏳ |
 
 ### Total stars: 2🌟
